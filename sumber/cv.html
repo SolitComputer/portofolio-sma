@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<!--
+  Sumber public/cv.pdf. Ubah teks di bawah, lalu jalankan: npm run cv
+  TODO: data dummy, ganti dengan data asli. Nama, kontak, sekolah, dan proyek masih contoh. Samakan dengan src/data/portofolio.ts.
+-->
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>CV Nayla Putri Azzahra</title>
+<style>
+  @font-face { font-family: "DM Serif Display"; src: url("../src/aset/DMSerifDisplay-Regular.ttf"); }
+  @font-face { font-family: Inter; font-weight: 400; src: url("../src/aset/Inter-Regular.ttf"); }
+  @font-face { font-family: Inter; font-weight: 400; font-style: italic; src: url("../src/aset/Inter-Italic.ttf"); }
+  @font-face { font-family: Inter; font-weight: 600; src: url("../src/aset/Inter-SemiBold.ttf"); }
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .lembar { position: relative; width: 210mm; height: 296.5mm; overflow: hidden; margin: 0 auto; background: linear-gradient(120deg, #F4E1FD, #FBEEF6 50%, #FDE8EE); color: #3F3650; font: 10.5pt/1.6 Inter, "Segoe UI", sans-serif; }
+  .hias { position: absolute; border-radius: 50%; }
+  .hias.a { right: -30mm; top: -38mm; width: 90mm; height: 90mm; background: #F4C8EA; }
+  .hias.b { right: -42mm; bottom: -46mm; width: 110mm; height: 110mm; background: #DFCAF5; }
+  main { position: relative; padding: 20mm 18mm; }
+  h1 { font: 400 42pt/1.05 "DM Serif Display", Georgia, serif; color: #2A203A; }
+  .lencana { display: inline-block; margin-top: 4mm; padding: 1.4mm 5mm; border-radius: 99mm; background: #E2D2F9; color: #2A203A; font-weight: 600; }
+  .ringkasan { margin-top: 7mm; max-width: 145mm; }
+  .kolom { display: grid; grid-template-columns: 62mm 1fr; gap: 8mm; margin-top: 10mm; }
+  .kartu { padding: 6.5mm; border: .4mm solid #fff; border-radius: 5mm; background: rgb(251 244 246 / .85); }
+  .kartu + .kartu { margin-top: 7mm; }
+  h2 { margin-bottom: 3.5mm; font: 400 16pt/1.2 "DM Serif Display", Georgia, serif; color: #2A203A; }
+  ul { list-style: none; }
+  li + li { margin-top: 1.6mm; }
+  .label { display: block; color: #745899; font-size: 8.5pt; font-weight: 600; }
+  a { color: inherit; text-decoration: none; }
+  .butir + .butir { margin-top: 4.5mm; }
+  .butir b { display: block; color: #1E112B; font-size: 11.5pt; font-weight: 600; }
+  .tahun { color: #745899; font-weight: 600; }
+  .kutipan { font-style: italic; }
+</style>
+</head>
+<body>
+<div class="lembar">
+<div class="hias a"></div>
+<div class="hias b"></div>
+<main>
+  <h1>Nayla Putri Azzahra</h1>
+  <p class="lencana">Fresh Graduate • High School (IPA)</p>
+  <p class="ringkasan">Saya adalah lulusan SMA dengan minat besar di bidang teknologi, desain, dan pengembangan diri. Saya dikenal sebagai pribadi yang disiplin, bertanggung jawab, mudah beradaptasi, dan selalu ingin belajar hal baru.</p>
+
+  <div class="kolom">
+    <div>
+      <section class="kartu">
+        <h2>Kontak</h2>
+        <ul>
+          <li><span class="label">Email</span><a href="mailto:naylaputri@example.com">naylaputri@example.com</a></li>
+          <li><span class="label">WhatsApp</span>+62 812 3456 7890</li>
+          <li><span class="label">LinkedIn</span>linkedin.com/in/<wbr><span style="white-space: nowrap">naylaputri-contoh</span></li>
+          <li><span class="label">Domisili</span>Indonesia</li>
+        </ul>
+      </section>
+      <section class="kartu">
+        <h2>Keahlian</h2>
+        <ul>
+          <li>Microsoft Office</li>
+          <li>Desain Grafis</li>
+          <li>Komunikasi</li>
+          <li>Teamwork</li>
+          <li>Problem Solving</li>
+          <li>Manajemen Waktu</li>
+        </ul>
+      </section>
+    </div>
+
+    <div>
+      <section class="kartu">
+        <h2>Riwayat Pendidikan</h2>
+        <div class="butir"><span class="tahun">2023 – 2026</span><b>SMA Negeri 1</b>Jurusan IPA</div>
+        <div class="butir"><span class="tahun">2020 – 2023</span><b>SMP Negeri 1</b></div>
+        <div class="butir"><span class="tahun">2017 – 2020</span><b>SD Negeri 1</b></div>
+      </section>
+      <section class="kartu">
+        <h2>Proyek</h2>
+        <div class="butir"><b>Karya Tulis Ilmiah</b>Penelitian sederhana tentang pengaruh cahaya pada tanaman.</div>
+        <div class="butir"><b>Desain Presentasi</b>Desain presentasi modern untuk kegiatan sekolah.</div>
+        <div class="butir"><b>Poster Kegiatan</b>Poster untuk acara sekolah dan organisasi.</div>
+      </section>
+      <section class="kartu">
+        <h2>Sifat</h2>
+        <p>Disiplin, Kreatif, Komunikatif, Bekerja Sama, Adaptif</p>
+      </section>
+    </div>
+  </div>
+</main>
+</div>
+</body>
+</html>
